@@ -1,0 +1,222 @@
+[gd_scene load_steps=11 format=3 uid="uid://c4t0mmpu2lilm"]
+
+[ext_resource type="PackedScene" uid="uid://qadhbikw0l53" path="res://Assets/3D_Assets/Environment/Rock_Cliff_Env_03.glb" id="1_scul4"]
+[ext_resource type="PackedScene" uid="uid://btb55ukflgfb0" path="res://Assets/3D_Assets/Environment/Tree_Group_Vege.glb" id="2_pcvp0"]
+[ext_resource type="PackedScene" uid="uid://rrmu25o0q04q" path="res://Assets/3D_Assets/Environment/Topiary_Tree_Vege_01.glb" id="3_37axr"]
+[ext_resource type="PackedScene" uid="uid://b0csfncm0ghxa" path="res://Assets/3D_Assets/Environment/Bush_Vege_2.glb" id="4_ol2hl"]
+[ext_resource type="PackedScene" uid="uid://cq2t31li44oc8" path="res://Player/player.tscn" id="5_pcvp0"]
+[ext_resource type="PackedScene" uid="uid://c3i2n56m7hg2i" path="res://Enemy/enemy.tscn" id="6_37axr"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pcvp0"]
+sky_top_color = Color(0.347812, 0.45239353, 0.6179468, 1)
+sky_horizon_color = Color(0.7423444, 0.7648636, 0.80577123, 1)
+ground_bottom_color = Color(0.27383652, 0.25933176, 0.25740913, 1)
+ground_horizon_color = Color(0.7423444, 0.7648636, 0.80577123, 1)
+
+[sub_resource type="Sky" id="Sky_37axr"]
+sky_material = SubResource("ProceduralSkyMaterial_pcvp0")
+
+[sub_resource type="Environment" id="Environment_ol2hl"]
+background_mode = 2
+sky = SubResource("Sky_37axr")
+tonemap_mode = 4
+tonemap_exposure = 1.2
+ssao_enabled = true
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xtl80"]
+albedo_color = Color(0.36485258, 0.60336024, 0.3221489, 1)
+
+[node name="World" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_ol2hl")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_color = Color(0.9566689, 0.9563909, 0.95104235, 1)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+use_collision = true
+size = Vector3(50, 1, 50)
+material = SubResource("StandardMaterial3D_xtl80")
+
+[node name="Vege" type="Node3D" parent="."]
+
+[node name="Rock_Cliff_Env_032" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -1.9073486e-06, 25)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (1)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1.9073486e-06, 25)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (2)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 25)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (3)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(2.1606684e-07, 0, -1.0000004, 0, 1, 0, 1.0000004, 0, 2.1606684e-07, -25, -1.9073486e-06, 15)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (4)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(2.1606684e-07, 0, -1.0000004, 0, 1, 0, 1.0000004, 0, 2.1606684e-07, -24, 0, -1)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (5)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(2.1606684e-07, 0, -1.0000004, 0, 1, 0, 1.0000004, 0, 2.1606684e-07, -25, -1.9073486e-06, -17)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (6)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(-1.0000007, 0, -3.501773e-07, 0, 1, 0, 3.501773e-07, 0, -1.0000007, -13, 0, -24)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (7)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(-1.0000007, 0, -3.501773e-07, 0, 1, 0, 3.501773e-07, 0, -1.0000007, 2, -1.9073486e-06, -24)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (8)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(-1.0000007, 0, -3.501773e-07, 0, 1, 0, 3.501773e-07, 0, -1.0000007, 18, -1.9073486e-06, -24)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (9)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(-5.662441e-07, 0, 1.0000013, 0, 1, 0, -1.0000013, 0, -5.662441e-07, 25, -1.9073486e-06, -11)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (10)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(-5.662441e-07, 0, 1.0000013, 0, 1, 0, -1.0000013, 0, -5.662441e-07, 25, -0.2503643, 4)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Rock_Cliff_Env_032 (11)" parent="Vege" instance=ExtResource("1_scul4")]
+transform = Transform3D(-5.662441e-07, 0, 1.0000013, 0, 1, 0, -1.0000013, 0, -5.662441e-07, 25, 0, 16)
+metadata/asset_placer_res_id = "uid://qadhbikw0l53"
+
+[node name="Tree_Group_Vege2" parent="Vege" instance=ExtResource("2_pcvp0")]
+transform = Transform3D(0.9848078, 0, -0.17364818, 0, 1, 0, 0.17364818, 0, 0.9848078, -14, 0, -12)
+metadata/asset_placer_res_id = "uid://btb55ukflgfb0"
+
+[node name="Topiary_Tree_Vege_012" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 18)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (1)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 14)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (2)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 18)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (3)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, 14)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (4)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 14)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (5)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, 6)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (6)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, 7)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (7)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, -16)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (8)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -16)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Topiary_Tree_Vege_012 (9)" parent="Vege" instance=ExtResource("3_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -11)
+metadata/asset_placer_res_id = "uid://rrmu25o0q04q"
+
+[node name="Bush_Vege_22" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 11)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (1)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 8)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (2)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(2.1606684e-07, 0, -1.0000004, 0, 1, 0, 1.0000004, 0, 2.1606684e-07, 2, 0, 9)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (3)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(2.1606684e-07, 0, -1.0000004, 0, 1, 0, 1.0000004, 0, 2.1606684e-07, 9, 0, 9)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (4)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(1.0000008, 0, 1.1175871e-07, 0, 1, 0, -1.1175871e-07, 0, 1.0000008, 12, 0, -7)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (5)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(1.0000008, 0, 1.1175871e-07, 0, 1, 0, -1.1175871e-07, 0, 1.0000008, 7, 0, -7)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (6)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(3.2782555e-07, 0, -1.0000011, 0, 1, 0, 1.0000011, 0, 3.2782555e-07, 4, 0, -9)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (7)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(3.2782555e-07, 0, -1.0000011, 0, 1, 0, 1.0000011, 0, 3.2782555e-07, 4, 0, -14)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (8)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(3.2782555e-07, 0, -1.0000011, 0, 1, 0, 1.0000011, 0, 3.2782555e-07, 18, 0, 6)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (9)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(3.2782555e-07, 0, -1.0000011, 0, 1, 0, 1.0000011, 0, 3.2782555e-07, 18, 0, 1)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (10)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(-1.0000014, 0, -5.289912e-07, 0, 1, 0, 5.289912e-07, 0, -1.0000014, -2, 1.9073486e-06, 18)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (11)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(-1.0000014, 0, -5.289912e-07, 0, 1, 0, 5.289912e-07, 0, -1.0000014, -7, 0, 18)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (12)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(-1.0000014, 0, -5.289912e-07, 0, 1, 0, 5.289912e-07, 0, -1.0000014, -17, 0, 19)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (13)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(-7.003546e-07, 0, 1.0000018, 0, 1, 0, -1.0000018, 0, -7.003546e-07, -19, 0, 16)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (14)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(0.6427883, 0, 0.7660464, 0, 1, 0, -0.7660464, 0, 0.6427883, 14, 0, 20)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Bush_Vege_22 (15)" parent="Vege" instance=ExtResource("4_ol2hl")]
+transform = Transform3D(-7.1525574e-07, 0, 1.0000021, 0, 1, 0, -1.0000021, 0, -7.1525574e-07, 20, 0, -11)
+metadata/asset_placer_res_id = "uid://b0csfncm0ghxa"
+
+[node name="Player" parent="." instance=ExtResource("5_pcvp0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="enemy" parent="Enemies" instance=ExtResource("6_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1844506, 0.9, -16.845263)
+
+[node name="enemy2" parent="Enemies" instance=ExtResource("6_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1082687, 0.9, -15.66107)
+max_health = 40.0
+
+[node name="enemy3" parent="Enemies" instance=ExtResource("6_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.925834, 0.9, -17.800648)
+
+[node name="enemy4" parent="Enemies" instance=ExtResource("6_37axr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4031496, 0.9, -12.442189)
+max_health = 30.0

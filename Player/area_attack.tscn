@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bvcpj7de8g2e5"]
+
+[ext_resource type="Script" uid="uid://bkiy5f53bpi2q" path="res://Player/area_attack.gd" id="1_euxcq"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g3gle"]
+radius = 1.0
+
+[node name="AreaAttack" type="ShapeCast3D"]
+shape = SubResource("CylinderShape3D_g3gle")
+script = ExtResource("1_euxcq")

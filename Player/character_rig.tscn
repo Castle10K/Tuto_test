@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://c1s403p2u6xag"]
+
+[ext_resource type="PackedScene" uid="uid://d2nhs8sava7dd" path="res://Assets/3D_Assets/Character/CharacterRig.glb" id="1_xd4v0"]
+
+[node name="CharacterRig" instance=ExtResource("1_xd4v0")]
+
+[node name="Knight_01" parent="GameRig/Skeleton3D" index="0"]
+visible = false
+
+[node name="Villager_01" parent="GameRig/Skeleton3D" index="2"]
+visible = false
+
+[node name="Villager_02" parent="GameRig/Skeleton3D" index="3"]
+visible = false

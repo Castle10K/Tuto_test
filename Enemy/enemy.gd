@@ -12,6 +12,8 @@ class_name Enemy
 #플레이어 딜링용 ShapeCast3D
 @onready var area_attack: ShapeCast3D = $Rig/AreaAttack
 
+@onready var player: Player = get_tree().get_first_node_in_group("Player")
+
 
 
 func _ready() -> void:
@@ -33,9 +35,11 @@ func check_for_attacks() -> void:
 		
 
 func _on_health_component_defeat() -> void:
+	player.stats.level_up()
 	rig.travel("Defeat")
 	collision_shape_3d.disabled = true
 	set_physics_process(false)
+	
 	
 
 func _on_rig_heavy_attack() -> void:

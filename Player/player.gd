@@ -39,7 +39,9 @@ var _attack_move_speed: float = 3.0
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	health_component.update_max_health(30.0)
-
+	
+	print(stats.get_base_speed())
+	
 func _physics_process(delta: float) -> void:
 	
 	mouse_camera_rotate() # 마우스 움직임에 따른 카메라 회전
